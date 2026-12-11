@@ -339,18 +339,6 @@
       ]
     },
     {
-      "id": "wanda",
-      "name": "万达电影",
-      "keys": ["senku_wanda_mi_"],
-      "author": "@gideonsenku",
-      "repo": "https://github.com/chavyleung/scripts/tree/master/wanda",
-      "script": "https://raw.githubusercontent.com/chavyleung/scripts/master/wanda/wanda.js",
-      "icons": [
-        "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/wanda.png",
-        "https://raw.githubusercontent.com/Orz-3/mini/master/Color/wanda.png"
-      ]
-    },
-    {
       "id": "ithome",
       "name": "IT之家",
       "keys": ["senku_ithome_userHash"],
