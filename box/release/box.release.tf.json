@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "0.20.0",
+      "tags": ["beta"],
+      "author": "@GideonSenku",
+      "msg": "feat(boxjs): 新增 MCP (Streamable HTTP) 服务端能力",
+      "notes": [
+        {
+          "name": "功能",
+          "descs": ["新增 /mcp 端点（无状态 Streamable HTTP / JSON-RPC 2.0），支持任意 MCP 客户端直接连接 http://boxjs.com/mcp", "提供 31 个完整 MCP Tools，覆盖系统概览、用户偏好、持久化键值读写、应用与订阅管理（含粘贴 JSON 订阅）、多账号会话切换、全局备份还原、脚本执行（含日志捕获）及 Surge HTTP-API 调用", "提供 5 个 MCP 静态资源与 3 个资源模板（boxjs://info、apps、usercfgs、sessions、backups、app/{appId}、data/{key}、backup/{backupId}）", "针对 LLM 上下文与客户端内存优化输出体积：列表与数据查询默认分页与摘要返回，支持按需展开与截断预览"]
+        }
+      ]
+    },
+    {
       "version": "0.19.30",
       "tags": ["beta"],
       "author": "@GideonSenku",
